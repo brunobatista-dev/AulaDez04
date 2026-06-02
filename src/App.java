@@ -1,6 +1,9 @@
+// Bruno Batista de Souza
+// RA: 1261948820
+
 public class App {
     public static void main(String[] args) {
-        // Criando e preenchendo o objeto conforme o exemplo
+
         Pet pet = new Pet();
         pet.nome = "Rex";
         pet.especie = "cachorro";
